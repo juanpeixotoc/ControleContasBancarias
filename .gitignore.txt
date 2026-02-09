@@ -1,0 +1,15 @@
+# Pastas do Visual Studio
+.vs/
+bin/
+obj/
+
+# Arquivos de usuário
+*.user
+*.suo
+*.pdb
+*.log
+*.cache
+
+# Configurações do ReSharper (se houver)
+_ReSharper*/
+*.DotSettings.user
